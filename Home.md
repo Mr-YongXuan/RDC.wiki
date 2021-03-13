@@ -12,7 +12,8 @@ hi~ 欢迎尝试使用RDC开源组件, 该组件通过http的方式与其他语�
 
 # RDC主动提交事件数据格式   
 RDC通过json提交数据, 对于不同的事件, 对应的json结构也会发生一定的变化, 以下是详细的说明:   
-### 事件组一: takeoff | land   
+### 事件组一:
+takeoff | land     
 ```
 {
     "basename":"Wilde",
@@ -39,3 +40,58 @@ player_type: 玩家载具名称
 player_ucid: 玩家唯一识别符   
 time: 游戏内时间戳   
 
+### 事件组二: 
+crash|eject|refuelingStart|dead|pilotDead|refuelingStop|birth|pilotFailure|detailedFailure|engineStartup|engineShutdown|playerEnterUnit|playerLeaveUnit   
+```
+{
+    "callsign":"Pontiac12",
+    "coalition":1,
+    "event":"eject",
+    "is_ai":true,
+    "pilot_name":"A2A_Spawn_Init_NORM#001-02",
+    "player_name":"",
+    "player_type":"Su-33",
+    "player_ucid":"",
+    "time":63792.68
+}
+```
+解释:     
+callsign: 玩家游戏内呼号   
+coalition: 玩家阵营 0:观察者 1.红方 2.蓝方   
+event: 事件名称   
+is_ai: 是否为AI玩家   
+pilot_name: 飞行员名称   
+player_name: 玩家昵称   
+player_type: 玩家载具名称   
+player_ucid: 玩家唯一识别符   
+time: 游戏内时间戳   
+
+### 特殊事件:
+shot
+```
+{
+    "callsign":"Springfield11",
+    "coalition":2,
+    "event":"shot",
+    "is_ai":false,
+    "pilot_name":"Pilot #109",
+    "player_name":"飞天陈皮皮",
+    "player_type":"FA-18C_hornet",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "time":63846.755,
+    "weapon_name":"AIM_120C",
+    "weapon_type":2
+}
+```
+解释:   
+callsign: 玩家游戏内呼号   
+coalition: 玩家阵营 0:观察者 1.红方 2.蓝方   
+event: 事件名称   
+is_ai: 是否为AI玩家   
+pilot_name: 飞行员名称   
+player_name: 玩家昵称   
+player_type: 玩家载具名称   
+player_ucid: 玩家唯一识别符   
+time: 游戏内时间戳   
+weapon_name: 发射的武器名称   
+weapon_type: 武器的类型, 详情可以参考DCS的枚举, 但该数据经过我多次测试发现几乎所有武器类型都为2, 所以这可能是不准确的   
