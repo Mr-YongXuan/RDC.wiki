@@ -95,3 +95,45 @@ player_ucid: 玩家唯一识别符
 time: 游戏内时间戳   
 weapon_name: 发射的武器名称   
 weapon_type: 武器的类型, 详情可以参考DCS的枚举, 但该数据经过我多次测试发现几乎所有武器类型都为2, 所以这可能是不准确的   
+
+### 特殊事件:
+hit
+```
+{
+    "callsign":"Springfield11",
+    "coalition":2,
+    "event":"hit",
+    "is_ai":false,
+    "pilot_name":"Pilot #109",
+    "player_name":"飞天陈皮皮",
+    "player_type":"FA-18C_hornet",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "target_callsign":"Pontiac11",
+    "target_coalition":1,
+    "target_is_ai":true,
+    "target_name":"",
+    "target_pilot_name":"A2A_Spawn_Init_NORM#001-01",
+    "target_type":"Su-33",
+    "time":63830.115,
+    "weapon_name":"AIM_9X",
+    "weapon_type":2
+}
+```
+解释:   
+callsign: 玩家游戏内呼号   
+coalition: 玩家阵营 0:观察者 1.红方 2.蓝方   
+event: 事件名称   
+is_ai: 是否为AI玩家   
+pilot_name: 飞行员名称   
+player_name: 玩家昵称   
+player_type: 玩家载具名称   
+player_ucid: 玩家唯一识别符   
+target_callsign: 目标玩家呼号   
+target_coalition: 目标玩家阵营   
+target_is_ai:true: 目标玩家是否为AI   
+target_name: 目标玩家昵称   
+target_pilot_name: 目标玩家飞行员昵称   
+target_type: 目标玩家载具名称   
+time: 游戏内时间戳   
+weapon_name: 发射的武器名称   
+weapon_type: 武器的类型, 详情可以参考DCS的枚举, 但该数据经过我多次测试发现几乎所有武器类型都为2, 所以这可能是不准确的   
