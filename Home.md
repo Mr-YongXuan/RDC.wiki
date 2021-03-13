@@ -137,3 +137,64 @@ target_type: 目标玩家载具名称
 time: 游戏内时间戳   
 weapon_name: 发射的武器名称   
 weapon_type: 武器的类型, 详情可以参考DCS的枚举, 但该数据经过我多次测试发现几乎所有武器类型都为2, 所以这可能是不准确的   
+
+### 特殊事件:
+inair_time   
+tips: 该事件并非DCS标准事件, 由RDC自行生成, 在玩家发生着陆 坠机 弹射 断开连接 更改slot等行为时上报玩家制空时长   
+```
+{
+    "event":"inair_time",
+    "inair_second":161,
+    "plane":"FA-18C_hornet",
+    "player_name":"飞天陈皮皮",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867"
+}
+```
+
+### 特殊事件:
+game_time   
+tips: 该事件并非DCS标准事件, 由RDC自行生成, 在玩家发生 断开连接 时上报玩家在服务器游玩总时长   
+```
+{
+    "event":"game_time",
+    "player_name":"明日香",
+    "player_ucid":"9a7305a6a9a92e3ed4f0243120a46e10",
+    "total_second":264
+}
+```
+
+### 特殊事件:
+kill   
+```
+{
+    "event":"kill",
+    "player_name":"飞天陈皮皮",
+    "player_side":2,
+    "player_type":"FA-18C_hornet",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "victim_name":"AI_CONTROLLER",
+    "victim_side":1,
+    "victim_type":"MiG-23MLD",
+    "victim_ucid":"",
+    "weapon_used":"F/A-18 Lot 20"
+}
+```
+
+### 特殊事件:
+firendly_kill   
+```
+{
+    "event":"firendly_kill",
+    "player_name":"飞天陈皮皮",
+    "player_side":2,
+    "player_type":"FA-18C_hornet",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "victim_name":"AI_CONTROLLER",
+    "victim_side":1,
+    "victim_type":"MiG-23MLD",
+    "victim_ucid":"",
+    "weapon_used":"F/A-18 Lot 20"
+}
+```
+
+
