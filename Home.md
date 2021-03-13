@@ -17,7 +17,7 @@ RDC通过json提交数据, 对于不同的事件, 对应的json结构也会发�
 {
     "basename":"Wilde",
     "callsign":"Springfield11",
-    "coalition":2,<br/>
+    "coalition":2,
     "event":"takeoff",
     "is_ai":false,
     "pilot_name":"Pilot #109",
