@@ -13,4 +13,28 @@ hi~ 欢迎尝试使用RDC开源组件, 该组件通过http的方式与其他语�
 # RDC主动提交事件数据格式   
 RDC通过json提交数据, 对于不同的事件, 对应的json结构也会发生一定的变化, 以下是详细的说明:   
 ### 事件组一: takeoff | land   
-`{"basename":"Wilde","callsign":"Springfield11","coalition":2,"event":"takeoff","is_ai":false,"pilot_name":"Pilot #109","player_name":"飞天陈皮皮","player_type":"FA-18C_hornet","player_ucid":"f16ca6531df3b58ce287ce05a9dcc867","time":61836.957}`
+`
+示例:
+{
+    "basename":"Wilde",
+    "callsign":"Springfield11",
+    "coalition":2,
+    "event":"takeoff",
+    "is_ai":false,
+    "pilot_name":"Pilot #109",
+    "player_name":"飞天陈皮皮",
+    "player_type":"FA-18C_hornet",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "time":61836.957
+}
+basename: 起飞or着陆机场名称 (于航母或者其他地面上着陆统一显示为Wilde)
+callsign: 玩家游戏内呼号
+coalition: 玩家阵营 0:观察者 1.红方 2.蓝方
+event: 事件名称
+is_ai: 是否为AI玩家
+pilot_name: 飞行员名称
+player_name: 玩家昵称
+player_type: 玩家载具名称
+player_ucid: 玩家唯一识别符
+time: 游戏内时间戳
+`
