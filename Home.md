@@ -98,6 +98,7 @@ weapon_type: 武器的类型, 详情可以参考DCS的枚举, 但该数据经过
 
 ### 特殊事件:
 hit
+tips: 由于该事件在发生撞机或者多人同时高速射击目标时会产生大量的hit事件, 建议在接收hit事件时采用队列或者其他方式,最高可能会产生每秒近3000次的hit事件。   
 ```
 {
     "callsign":"Springfield11",
@@ -197,4 +198,39 @@ firendly_kill
 }
 ```
 
+### 特殊事件:
+connect   
+```
+{
+    "event":"connect",
+    "player_ipaddr":"打码.打码.打码.打码:5466",
+    "player_name":"飞天陈皮皮",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867"
+}
+```
 
+### 特殊事件:
+disconnect   
+tips: disconnect事件目前有点小bug, 预期将在下个版本修复, 该bug导致无法得知哪个玩家断开连接。   
+```
+{
+    "event":"disconnect",
+    "player_name":"AI_CONTROLLER",
+    "player_ucid":""
+}
+```
+
+### 特殊事件:
+change_slot 玩家切换载具或回到观众席
+```
+{
+    "event":"change_slot",
+    "player_name":"飞天陈皮皮",
+    "player_ucid":"f16ca6531df3b58ce287ce05a9dcc867",
+    "prev_side":0,
+    "solt_id":"401"
+}
+```
+解释:   
+prev_side: 切换席位前选择的阵营 0:观众席 1:红方 2:蓝方   
+solt_id: 当前席位id   
